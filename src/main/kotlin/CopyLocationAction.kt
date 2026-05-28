@@ -21,19 +21,6 @@ class CopyLocationAction : AnAction() {
         val basePath = project.basePath ?: return
         val relativePath = file.path.removePrefix("$basePath/")
 
-        val text = buildString {
-            append("@$relativePath")
-            val selectionModel = editor.selectionModel
-            if (selectionModel.hasSelection()) {
-                val startLine = editor.document.getLineNumber(selectionModel.selectionStart) + 1
-                val endLine = editor.document.getLineNumber(selectionModel.selectionEnd) + 1
-                append(" 第${startLine}行")
-                if (endLine != startLine) {
-                    append("到第${endLine}行")
-                }
-            }
-        }
-
-        CopyPasteManager.getInstance().setContents(StringSelection(text))
+        CopyPasteManager.getInstance().setContents(StringSelection("@$relativePath"))
     }
 }

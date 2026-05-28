@@ -4,10 +4,7 @@
 
 ## 功能
 
-- **复制位置信息**：在编辑器中右键点击，选择「复制位置信息」即可将当前文件的相对路径复制到剪贴板。
-  - 未选中文本时：复制 `@src/main/kotlin/CopyLocationAction.kt`
-  - 选中单行文本：复制 `@src/main/kotlin/CopyLocationAction.kt 第10行`
-  - 选中多行文本：复制 `@src/main/kotlin/CopyLocationAction.kt 第10行到第20行`
+- **复制位置信息**：在编辑器中右键点击，选择「复制位置信息」即可将当前文件的相对路径复制到剪贴板，格式为 `@src/main/kotlin/CopyLocationAction.kt`。
 
 ## 构建
 
