@@ -4,7 +4,9 @@
 
 ## 功能
 
-- **复制位置信息**：在编辑器中右键点击，选择「复制位置信息」即可将当前文件的相对路径复制到剪贴板，格式为 `@src/main/kotlin/CopyLocationAction.kt`。
+- **复制位置信息**：在编辑器中右键点击，选择「复制位置信息」即可将当前文件的相对路径以 Markdown 链接格式复制到剪贴板：
+  - 未选中文本时，仅复制文件链接：`[CopyLocationAction.kt](src/main/kotlin/CopyLocationAction.kt)`
+  - 选中了文本时，追加行号锚点：`[CopyLocationAction.kt](src/main/kotlin/CopyLocationAction.kt#L12-L15)`（单行则为 `#L12`）
 
 ## 构建
 
@@ -34,7 +36,7 @@
 
 - **语言**：Kotlin
 - **目标 IDE**：IntelliJ IDEA 2025.3.5
-- **插件 SDK**：使用本地 IntelliJ IDEA 安装（`~/Applications/IntelliJ IDEA.app`）
+- **插件 SDK**：使用本地 IntelliJ IDEA 安装（Windows 默认位置 `%LOCALAPPDATA%\Programs\IntelliJ IDEA`）
 
 ## 许可证
 

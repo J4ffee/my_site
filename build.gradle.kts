@@ -12,7 +12,7 @@ dependencies {
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
     intellijPlatform {
-        local(System.getProperty("user.home") + "/Applications/IntelliJ IDEA.app")
+        local(System.getProperty("user.home") + "/AppData/Local/Programs/IntelliJ IDEA")
         testFramework(TestFrameworkType.Platform)
 
         // Add plugin dependencies for compilation here, for example:

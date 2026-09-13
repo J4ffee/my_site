@@ -21,6 +21,16 @@ class CopyLocationAction : AnAction() {
         val basePath = project.basePath ?: return
         val relativePath = file.path.removePrefix("$basePath/")
 
-        CopyPasteManager.getInstance().setContents(StringSelection("@$relativePath"))
+        val anchor = buildString {
+            val selectionModel = editor.selectionModel
+            if (selectionModel.hasSelection()) {
+                val startLine = editor.document.getLineNumber(selectionModel.selectionStart) + 1
+                val endLine = editor.document.getLineNumber(selectionModel.selectionEnd) + 1
+                append("#L$startLine")
+                if (endLine != startLine) append("-L$endLine")
+            }
+        }
+
+        CopyPasteManager.getInstance().setContents(StringSelection("[${file.name}]($relativePath)$anchor"))
     }
 }
